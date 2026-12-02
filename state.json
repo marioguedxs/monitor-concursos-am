@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-01T03:36:55.650Z",
+  "lastRunAt": "2026-12-02T11:37:23.819Z",
   "seenLinks": [
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE82LWc5Si1JMmNHNVRxUXByemVOS3ZFUWtxUEpnT0VmYnJoOWNmS2VkZnB1MUd1QnRmc2pKMFpGQTU5N2NFUGZkcXhIM05pOWtweS1KYWNlbFdHSmpZdXVtR0hnSUxqNGxNaUxJVVJkUDJDN2g3VGdXcDNB?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKb2FfQUFMTXEyN0dYblJGd3F3Q1hIaDhFcWRVaThFZ1VVamFaMERtbGhiM290QWVaVEhKZ0NyOTJaQnhTVEJqWEVtNHUyRFp0OUd4cEt1V2p6emVtNmxOM251dzYzQQ?oc=5"
@@ -166,6 +166,18 @@
       ],
       "textHash": "be856a500c3c8b5913a8caa72e7cef9bb7dc9c32ac9a9f09a451728d3b94807c",
       "updatedAt": "2026-11-30T03:10:23.100Z"
+    },
+    "https://www.cge.am.gov.br/acesso-a-informacao/concursos-e-selecoes-publicas/": {
+      "links": [
+        "https://app-sa.readspeaker.com/cgi-bin/rsent?customerid=19&lang=pt_br&readid=post-10349&url=",
+        "https://twitter.com/share?ref_src=twsrc%5Etfw",
+        "https://www.cge.am.gov.br/wp-content/uploads/2026/04/PORTARIA-N.-007-2026-GCG-CGE-ALTERA-A-PORTARIA-N.-123-2025-INSTITUI-COMISSAO-ESPECIAL-DO-CONCURSO-PUBLICO-DA-CGE.pdf",
+        "https://www.cge.am.gov.br/wp-content/uploads/2026/04/PORTARIA-N.-037-2026-GCG-CGE-ALTERA-A-PORTARIA-N.-123-2025-INSTITUI-COMISSAO-ESPECIAL-DO-CONCURSO-PUBLICO-DA-CGE.pdf",
+        "https://www.cge.am.gov.br/wp-content/uploads/2026/04/PORTARIA-N.-123-2025-GCG-CGE-INSTITUI-COMISSAO-ESPECIAL-DO-CONCURSO-PUBLICO-CGE.pdf",
+        "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.cge.am.gov.br%2Facesso-a-informacao%2Fconcursos-e-selecoes-publicas%2F%2F&src=sdkpreparse"
+      ],
+      "textHash": "9f4c0a6f1f8b2f0f3a0e677f63fc28859818240ccdac9e3cdbfc70933f3812e2",
+      "updatedAt": "2026-12-02T11:37:09.117Z"
     }
   }
 }
